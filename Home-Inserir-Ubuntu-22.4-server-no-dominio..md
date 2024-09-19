@@ -13,9 +13,9 @@
 
 //Inserir os dados abaixo substituindo a palavra DOMINIO.COM.BR
 	
- "[libdefaults]
- udp_preference_limit = 0
- default_realm = DOMINIO.COM.BR"
+###### [libdefaults]
+###### udp_preference_limit = 0
+###### default_realm = DOMINIO.COM.BR
 	
 //Listar Dominio
 	
@@ -34,24 +34,24 @@
 
 	vi /etc/sssd/sssd.conf
 //Inserir as informações abaixo substituindo DOMINIO.COM.BR e NOME_DA_MAQUINA
-[sssd]
-domains = DOMINIO.COM.BR
-config_file_version = 2
-services = nss, pam
+###### [sssd]
+###### domains = DOMINIO.COM.BR
+###### config_file_version = 2
+###### services = nss, pam
 
-[domain/DOMINIO.COM.BR]
-default_shell = /bin/bash
-krb5_store_password_if_offline = True
-cache_credentials = True
-krb5_realm = LEILOES.LAN.BR
-realmd_tags = manages-system joined-with-adcli
-id_provider = ad
-fallback_homedir = /home/%u@%d
-ad_domain = leiloes.lan.br
-use_fully_qualified_names = True
-ldap_id_mapping = True
-access_provider = simple
-simple_allow_groups = Domain Admins, NOME_DA_MAQUINA
+###### [domain/DOMINIO.COM.BR]
+###### default_shell = /bin/bash
+###### krb5_store_password_if_offline = True
+###### cache_credentials = True
+###### krb5_realm = DOMINIO.COM.BR
+###### realmd_tags = manages-system joined-with-adcli
+###### id_provider = ad
+###### fallback_homedir = /home/%u@%d
+###### ad_domain = DOMINIO.COM.BR
+###### use_fully_qualified_names = True
+###### ldap_id_mapping = True
+###### access_provider = simple
+###### simple_allow_groups = Domain Admins, NOME_DA_MAQUINA
 
 
 //Validar permissão de acesso SSH
