@@ -13,9 +13,9 @@
 
 //Inserir os dados abaixo substituindo a palavra DOMINIO.COM.BR
 	
- [libdefaults]
+ "[libdefaults]
  udp_preference_limit = 0
- default_realm = DOMINIO.COM.BR	
+ default_realm = DOMINIO.COM.BR"
 	
 //Listar Dominio
 	
