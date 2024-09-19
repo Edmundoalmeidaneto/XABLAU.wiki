@@ -1,7 +1,7 @@
 //Instalar SSSD
 	sudo apt-get install realmd sssd sssd-tools samba-common krb5-user packagekit adcli
 	
-	Inserir o dominio leiloes.lan.br
+	Inserir o dominio DOMINIO.COM.BR
 
 //Criar BKP do arquivo krb5.conf
 
