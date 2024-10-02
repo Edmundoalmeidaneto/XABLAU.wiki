@@ -19,7 +19,7 @@
 	
 //Listar Dominio
 	
-	sudo realm discover leiloes.lan.br
+	sudo realm discover DOMINIO.COM.BR
 
 //Ingressar no dominio - substituir USUARIO_DO_AD e também substituir DOMINIO.COM.BR
 	
